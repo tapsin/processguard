@@ -16,6 +16,7 @@ Windows için hafif görev yöneticisi. Tüm çalışan süreçleri listeler, he
 - **Görev Yöneticisi** — Windows'un kendi görev yöneticisine hızlı erişim
 - **Tek exe** — kurulum gerektirmez, `ProcessGuard.exe` dosyasını çalıştırın
 - İndir : https://files.fm/f/sf7spysrvggq3zmb
+
 ## Kullanım
 
 1. `ProcessGuard.exe` dosyasını indirin ve çift tıklayın.
@@ -44,11 +45,21 @@ pyinstaller --onefile --noconsole --name ProcessGuard process_guard.py
 
 MIT — bkz. [LICENSE](LICENSE).
 
-## DONATE
+---
 
-<table border="1">
-<tr><td>USDT TRC20</td><td><code>TYCK6ZyMS6UDt787foPH2QwFuvkdqMw1Jv</code></td></tr>
-<tr><td>USDT BSC20</td><td><code>0x15aac92a1945ddbe5c79304bfa388d6be99b26a3</code></td></tr>
-</table>
+## 💙 Support / Donate
 
-Created by TAPSIN
+If you find this tool useful, consider supporting development:
+
+| Network | Address |
+|---------|---------|
+| **USDT (TRC20)** | `TYCK6ZyMS6UDt787foPH2QwFuvkdqMw1Jv` |
+| **USDT (BSC20 / BEP20)** | `0x15aac92a1945ddbe5c79304bfa388d6be99b26a3` |
+
+[![Star This Repo](https://img.shields.io/badge/Star-This-Repo-blue?style=for-the-badge)](https://github.com/tapsin/processguard/stargazers)
+[![Tweet](https://img.shields.io/badge/Tweet-Thank%20You-1DA1F2?style=for-the-badge)](https://twitter.com/intent/tweet?text=I%20just%20used%20a%20great%20security%20tool)
+[![Donate](https://img.shields.io/badge/Donate-OpenBot-yellow?style=for-the-badge)](https://opencode.chat)
+
+---
+
+Created by <strong>TAPSIN</strong>
